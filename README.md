@@ -252,7 +252,7 @@ for episode in range(500):
 ## Quickstart
 
 ```bash
-git clone https://github.com/amit51/cyber-openenv.git
+git clone https://github.com/AmitChowdary122/cyber-openenv.git
 cd cyber-openenv
 pip install -e .
 
@@ -303,7 +303,7 @@ spirit -- every step returns a `StepReward(value, breakdown)` with named
 components (`step_penalty`, `repeat_penalty`, `new_attacker_evidence`,
 `correlation_bonus`, `correct_attacker_id`, `wrong_benign_close`,
 `evidence_quality_bonus`, ...). We expose that machinery as an idiomatic
-[OpenEnv RFC 004](https://github.com/meta-llama/openenv) `Rubric` tree
+[OpenEnv RFC 004](https://github.com/openenv/OpenEnv) `Rubric` tree
 in `cybersoc_arena/rubric.py`, so judges grepping for `Rubric` find a
 real, introspectable implementation:
 
